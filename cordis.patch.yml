@@ -1,0 +1,3 @@
+- insert:
+    - id: backup-retention
+      name: 'dsh-backup-retention'
